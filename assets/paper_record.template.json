@@ -1,0 +1,111 @@
+{
+  "paper_stem": "20260101_Example_Paper_Title",
+  "short_name": "ExampleMethod",
+  "pdf_path": "D:\\research\\01_综合\\20260101_Example_Paper_Title.pdf",
+  "page_count": 12,
+  "extracted_char_count": 42000,
+  "metadata": {
+    "标题": "Example Paper Title",
+    "作者": "Author A; Author B",
+    "机构": "Example University",
+    "发表/状态": "arXiv preprint; status verified on 2026-01-02",
+    "日期/版本": "First submitted 2026-01-01; v1",
+    "DOI/arXiv": "arXiv:2601.00001",
+    "链接": "https://arxiv.org/abs/2601.00001",
+    "代码": "未报告",
+    "模型规模/Backbone": "未报告",
+    "数据集/Benchmark": "ExampleBench",
+    "纳入理由": "Directly relevant, recent, and empirically evaluated"
+  },
+  "one_sentence": "ExampleMethod addresses ... by ... and reports ... on ExampleBench (Table 1, p. 6).",
+  "detailed_sections": [
+    {
+      "title": "研究背景",
+      "blocks": [
+        {"type": "paragraph", "text": "Explain the field context and why the problem matters."}
+      ]
+    },
+    {
+      "title": "现有限制/问题",
+      "blocks": [
+        {"type": "bullet", "label": "Prior limitation", "text": "Specific limitation with source location."}
+      ]
+    },
+    {
+      "title": "所提出的方法",
+      "blocks": [
+        {"type": "subheading", "text": "1 Overall architecture", "level": 2},
+        {"type": "paragraph", "text": "Describe the end-to-end method."},
+        {"type": "image", "path": "", "caption": "Fig. 2, p. 4: method overview.", "width_inches": 6.0}
+      ]
+    },
+    {
+      "title": "方法如何解决上述问题",
+      "blocks": [
+        {"type": "bullet", "label": "Mechanism-to-problem mapping", "text": "Explain the causal link and evidence."}
+      ]
+    },
+    {
+      "title": "主要实验与结果",
+      "blocks": [
+        {"type": "subheading", "text": "1 Experimental setup", "level": 2},
+        {"type": "paragraph", "text": "Hardware, model, training, datasets, metrics, and baselines; mark unreported facts."},
+        {"type": "table", "headers": ["Setting", "Result", "Source"], "rows": [["Main", "0.0", "Table 1, p. 6"]]}
+      ]
+    },
+    {
+      "title": "局限性与可借鉴点",
+      "blocks": [
+        {"type": "subheading", "text": "局限性", "level": 2},
+        {"type": "bullet", "label": "Limitation", "text": "State scope and evidence."},
+        {"type": "subheading", "text": "可借鉴点", "level": 2},
+        {"type": "bullet", "label": "Reusable idea", "text": "Connect to a concrete follow-up experiment."}
+      ]
+    },
+    {
+      "title": "关键词/术语表",
+      "blocks": [
+        {"type": "bullet", "label": "Term", "text": "Definition."}
+      ]
+    },
+    {
+      "title": "证据锚点",
+      "blocks": [
+        {"type": "bullet", "label": "Main claim", "text": "Table 1, p. 6."}
+      ]
+    }
+  ],
+  "concise_sections": [
+    {
+      "title": "1.现有限制",
+      "blocks": [
+        {"type": "paragraph", "label": "1.1 Existing issue", "text": "Explain directly in Chinese."}
+      ]
+    },
+    {
+      "title": "2.方法概括：核心机制 + 研究价值",
+      "blocks": [
+        {"type": "subheading", "text": "2.1 Core component", "level": 2},
+        {"type": "paragraph", "text": "Plain-language mechanism summary."}
+      ]
+    },
+    {
+      "title": "3.实验",
+      "blocks": [
+        {"type": "paragraph", "label": "3.1 算力", "text": "未报告"},
+        {"type": "paragraph", "label": "3.2 模型", "text": "Example backbone"},
+        {"type": "paragraph", "label": "3.3 训练策略", "text": "Example training"},
+        {"type": "paragraph", "label": "3.4 Benchmark", "text": "ExampleBench"},
+        {"type": "paragraph", "label": "3.5 主要结果", "text": "Main metric with table/page source"},
+        {"type": "paragraph", "label": "3.6 消融/效率", "text": "Key finding"}
+      ]
+    },
+    {
+      "title": "4.局限性/可借鉴点",
+      "blocks": [
+        {"type": "paragraph", "label": "4.1 局限性", "text": "Specific limitation."},
+        {"type": "paragraph", "label": "4.2 可借鉴点", "text": "Concrete reusable idea."}
+      ]
+    }
+  ]
+}

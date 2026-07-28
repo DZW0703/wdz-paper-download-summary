@@ -1,0 +1,4 @@
+interface:
+  display_name: "WDZ Paper Download & Summary"
+  short_description: "系统检索筛选论文、分类下载并生成两类 Word 总结"
+  default_prompt: "Use $wdz-paper-download-summary to 调研流式视频理解，并将筛选论文与双份 Word 总结保存到我指定的目录。"
